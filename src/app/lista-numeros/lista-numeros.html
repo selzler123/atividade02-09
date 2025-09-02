@@ -1,0 +1,16 @@
+<div style="max-width: 400px; margin: auto; padding: 20px">
+  <h2>Lista de Números</h2>
+</div>
+
+<input type="number"
+  [(ngModel)]="novoNumero" 
+  placeholder="Digite um número"/>
+
+  <button (click)="adicionarNumero()">Adicionar Número</button>
+
+</ul>
+<li *ngFor="let numero of listaNumeros; let i = index">
+  {{numero}}
+  <button (click)="removerNumero(i)">Remover Número</button>
+</li>
+</div>
